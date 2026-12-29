@@ -15,7 +15,7 @@
     "gulp-rename": "1.2.2",
     "gulp-serve": "1.4.0",
     "gulp-uglify": "2.0.0",
-    "jshint": "2.9.4",
+    "jshint": "2.13.6",
     "pump": "1.0.2",
     "run-sequence": "1.2.2"
   }
